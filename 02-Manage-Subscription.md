@@ -1,8 +1,10 @@
 **How to Manage Subscription for proxmox**
 
 ```
-https://syncbricks.com/how-to-disable-the-proxmox-enterprise-repository-and-enable-the-no-subscription-repository/
-https://syncbricks.com/how-to-disable-the-proxmox-subscription-nag-warning/
+Web UI > Go to Updates > Repositories
+      > Click the enterprise repository entry (and any Ceph enterprise entry if you use Ceph) and click Disable.
+      > Click Add, choose No-Subscription (if you're running a homelab/non-production setup), then refresh/update.
+   
 ```
 
 ```
@@ -12,8 +14,6 @@ https://syncbricks.com/how-to-disable-the-proxmox-subscription-nag-warning/
 -> Updates
 -> Repositories
 -> From here you can Enable and Disable the repos
-
--> or Follow the above link steps
 
 ```
 
