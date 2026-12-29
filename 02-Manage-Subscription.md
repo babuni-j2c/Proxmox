@@ -27,9 +27,17 @@ $ apt full-upgrade -y
 
 
 ```
-sed -Ezi.bak "s/(function ?\\(orig_cmd\\) \\{)/\\1\\n\\torig_cmd\\(\\);\\n\\treturn;/g" /usr/share/javascript/proxmox-widget-toolkit/proxmoxlib.js && systemctl restart pveproxy.service
+$ sed -i.bak "s/data.status.toLowerCase() !== 'active'/false/g" /usr/share/javascript/proxmox-widget-toolkit/proxmoxlib.js && systemctl restart pveproxy.service
+
 
 ```
+**If above one is not working**
+```
+$ sed -i.bak 's/checked_command: function (orig_cmd) {$/& orig_cmd(); return;/' /usr/share/javascript/proxmox-widget-toolkit/proxmoxlib.js && systemctl restart pveproxy.service
+
+$ open from new browser
+```
+
 
 ```
 
