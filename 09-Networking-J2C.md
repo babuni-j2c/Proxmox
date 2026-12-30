@@ -39,3 +39,8 @@
                                   > Create > Linux Bridge > [Nane: internet, vlan aware: yes , bridge port: vlan200]
 - Save
 ```
+
+<img width="2364" height="758" alt="image" src="https://github.com/user-attachments/assets/c14855c3-5b0c-4adb-915a-c76d6e557a12" />
+
+
+<img width="2364" height="596" alt="image" src="https://github.com/user-attachments/assets/8db075f1-7a85-4a1f-9c82-765d98949a84" />
