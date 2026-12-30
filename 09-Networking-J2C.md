@@ -45,3 +45,21 @@
 
 ## Proxmox-Silver
 <img width="2364" height="596" alt="image" src="https://github.com/user-attachments/assets/8db075f1-7a85-4a1f-9c82-765d98949a84" />
+
+## vmbr1
+<img width="1226" height="656" alt="image" src="https://github.com/user-attachments/assets/59b8529b-a228-4b25-861f-b2bd8fca5bd2" />
+
+## vmbr > vlan-100
+<img width="1102" height="618" alt="image" src="https://github.com/user-attachments/assets/b49c0f29-f308-416d-ab36-e56e66c2d1ce" />
+
+## vmbr > vlan-100 > airgap
+<img width="1082" height="554" alt="image" src="https://github.com/user-attachments/assets/d403fcd6-e35a-4e7f-91a9-a9414e449754" />
+
+## vmbr > vlan-200
+<img width="1100" height="610" alt="image" src="https://github.com/user-attachments/assets/50dd71bb-c650-4f7e-a046-45a5c926d502" />
+
+## vmbr > vlan-200 > internet
+<img width="1074" height="544" alt="image" src="https://github.com/user-attachments/assets/2c786a05-1a59-4c81-9ef8-857269280878" />
+
+
+
