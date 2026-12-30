@@ -3,7 +3,7 @@
 1) WAN
 2) LAN
 3) Vlan-100
-4) VLan-200
+4) VLan-200?<br>
 ...... <br>
 5) WAN 192.168.0.10/24 static IP
 6) LAB 10.10.10.10/24 static IP
