@@ -15,9 +15,27 @@
 ```
 - It will get auto configure while install the proxmox
 - ni0 > Linux bridge > vmbr0 > IP [192.168.0.11/24, 192.168.0.1, Bridge Port = nic0]
+- Save
       
 ```
 **LAN Configure**
 ```
 - Proxmox host > System > Network > Create > Linux Bridge > vmbr1 > IP [10.10.10.10/24, gataway = Empty, Vlan aware = Yes, Bridge Port = nic1]
+- Save
+```
+
+**VLan-100 - Created from OpnSense**
+```
+- Proxmox host > System > Network > Create > Linux Vlan > [Name: vlan100 , vlan raw device:vmbr1 
+                                  > Create > Linux Bridge > [Nane: internet, vlan aware: yes , bridge port: vlan100]
+- Save
+```
+
+
+
+**VLan-200 - Created from OpnSense**
+```
+- Proxmox host > System > Network > Create > Linux Vlan > [Name: vlan200 , vlan raw device:vmbr1 
+                                  > Create > Linux Bridge > [Nane: internet, vlan aware: yes , bridge port: vlan200]
+- Save
 ```
