@@ -11,7 +11,13 @@
 3) Vlan-100 172.16.100.0/24
 4) Vlan-200 172.16.200.0/24
 ```
+**WAN Configure**
 ```
-1) 
-
+- It will get auto configure while install the proxmox
+- ni0 > Linux bridge > vmbr0 > IP [192.168.0.11/24, 192.168.0.1, Bridge Port = nic0]
+      
+```
+**LAN Configure**
+```
+- Proxmox host > System > Network > Create > Linux Bridge > vmbr1 > IP [10.10.10.10/24, gataway = Empty, Vlan aware = Yes, Bridge Port = nic1]
 ```
